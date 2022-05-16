@@ -1,6 +1,6 @@
 <1과목>
 
->1. LSTM, CNN, SVM, Autoencoder 중에 딥러닝이 아닌 것은?
+>1. LSTM, CNN, SVM, Autoencoder 중에 딥러닝이 아닌 것은?  
 SVM
 
 >2. 통신, 물가, 의료, 교통데이터 중 공공데이터가 아닌 것은?
